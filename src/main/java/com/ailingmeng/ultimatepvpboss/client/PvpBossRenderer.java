@@ -13,8 +13,10 @@ import net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer;
 import net.minecraft.client.renderer.entity.layers.ItemInHandLayer;
 import net.minecraft.resources.ResourceLocation;
 
+import net.minecraft.client.resources.DefaultPlayerSkin;
+
 public class PvpBossRenderer extends LivingEntityRenderer<PvpBossEntity, PlayerModel<PvpBossEntity>> {
-    private static final ResourceLocation STEVE = new ResourceLocation("textures/entity/steve.png");
+    private static final ResourceLocation STEVE = DefaultPlayerSkin.getDefaultSkin();
 
     public PvpBossRenderer(EntityRendererProvider.Context ctx) {
         super(ctx, new PlayerModel<>(ctx.bakeLayer(ModelLayers.PLAYER), false), 0.5F);

@@ -14,6 +14,8 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
+import net.minecraft.client.resources.DefaultPlayerSkin;
+
 public final class BossSkinTexture {
     private static final Map<String, ResourceLocation> CACHE = new ConcurrentHashMap<>();
     private static final Map<String, Boolean> LOADING = new ConcurrentHashMap<>();
@@ -35,7 +37,7 @@ public final class BossSkinTexture {
             t.setDaemon(true);
             t.start();
         }
-        return new ResourceLocation("textures/entity/steve.png");
+        return DefaultPlayerSkin.getDefaultSkin();
     }
 
     private static void download(String key, String username) {
